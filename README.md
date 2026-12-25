@@ -1,5 +1,17 @@
 # VehicleGPT
 
+## Download the project
+
+**[Download the demo video (MP4)](https://github.com/nayanan-2006/VehicleGPT/raw/refs/heads/downloads/VehicleGPT_demo.mp4)** · 36 seconds, silent walkthrough
+
+**[Download the core project (27 MB)](https://github.com/nayanan-2006/VehicleGPT/raw/refs/heads/downloads/VehicleGPT_Core.zip)** · Includes the app, notebook, data, results, slides and installer.
+
+**Optional Qwen weights** · [Part 1](https://github.com/nayanan-2006/VehicleGPT/raw/refs/heads/downloads/Qwen1.zip) · [Part 2](https://github.com/nayanan-2006/VehicleGPT/raw/refs/heads/downloads/Qwen2.zip) · [Part 3](https://github.com/nayanan-2006/VehicleGPT/raw/refs/heads/downloads/Qwen3.zip) · [Part 4](https://github.com/nayanan-2006/VehicleGPT/raw/refs/heads/downloads/Qwen4.zip) · [Part 5](https://github.com/nayanan-2006/VehicleGPT/raw/refs/heads/downloads/Qwen5.zip) · [Part 6](https://github.com/nayanan-2006/VehicleGPT/raw/refs/heads/downloads/Qwen6.zip)
+
+Extract the core ZIP. Save all six ZIPs unopened beside `install_qwen.py` in the extracted folder. Run `python install_qwen.py` there. The installer checks each part before rebuilding the model. If you cloned with Git LFS, you already have the same weights.
+
+[Browse all downloads and checksums](https://github.com/nayanan-2006/VehicleGPT/tree/downloads) · [Team development setup](https://github.com/nayanan-2006/VehicleGPT#start-the-demo)
+
 The project contains the 70-trip BMW i3 dataset at one-second resolution, trained models and a local Streamlit demo. Start with **RESULTS.md** for the experiment tables and **VehicleGPT.ipynb** for a walkthrough. The app runs with local rules by default. The optional INT8 model is included in edge_model/.
 
 ## Start the demo
@@ -7,7 +19,7 @@ The project contains the 70-trip BMW i3 dataset at one-second resolution, traine
 Use Python 3.12 in a fresh virtual environment. Install [Git LFS](https://git-lfs.com/) before cloning to get all model weights. GitHub's Download ZIP may contain only pointers for those files. The rules demo works without Qwen.
 
     git lfs install
-    git clone https://github.com/nayanan-2006/VehicleGPT.git
+    git clone --single-branch --branch main https://github.com/nayanan-2006/VehicleGPT.git
     cd VehicleGPT
     git lfs pull
     git lfs fsck
