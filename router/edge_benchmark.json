@@ -1,0 +1,493 @@
+{
+  "summary": {
+    "machine": "x86_64",
+    "setup_seconds": 8.775668583999959,
+    "queries": 50,
+    "median": 1.5504783369999586,
+    "p95": 4.165203168000062,
+    "slowest": 7.160422395999831,
+    "peak_process_mib": 827.1875
+  },
+  "queries": [
+    {
+      "question": "give me a recap of TripA01",
+      "request": {
+        "tool": "summarize_trip",
+        "trip": "TripA01"
+      },
+      "answer": "TripA01 excerpt covers 920 s and 7.01 km. Mean and peak speeds were 27.4 and 52.8 km/h. Net discharge was 1.180 kWh. Recorded events including simulations: 1.",
+      "seconds": 1.3908171610000863
+    },
+    {
+      "question": "compare TripA01 with TripA11",
+      "request": {
+        "tool": "compare_trips",
+        "trip_a": "TripA01",
+        "trip_b": "TripA11"
+      },
+      "answer": "TripA01 excerpt covered 7.01 km, 0.168 kWh/km and 21.0\u201322.0 \u00b0C. TripA11 excerpt covered 17.36 km, 0.146 kWh/km and 26.0\u201328.0 \u00b0C.",
+      "seconds": 1.5769194640001842
+    },
+    {
+      "question": "show events for TripA01",
+      "request": {
+        "tool": "find_anomalies",
+        "trip": "TripA01"
+      },
+      "answer": "TripA01 at 519 s, ADAS disengagement (Simulated example)",
+      "seconds": 1.7120104810001067
+    },
+    {
+      "question": "predict temperature for TripA01 at 120 s",
+      "request": {
+        "tool": "predict_signal",
+        "trip": "TripA01",
+        "time": 120
+      },
+      "answer": "At 150 s the forecast is 22.004 \u00b0C.",
+      "seconds": 0.7852259400001458
+    },
+    {
+      "question": "why did temperature change on TripA01",
+      "request": {
+        "tool": "explain_change",
+        "trip": "TripA01",
+        "signal": "battery_temperature"
+      },
+      "answer": "Largest mean absolute model contributions on up to 32 evenly spaced samples in \u00b0C (associations only) \u2014 batt_power_kw_avg 0.011467, battery_temperature 0.0085467, battery_current 0.0070818",
+      "seconds": 4.378938931999983
+    },
+    {
+      "question": "give me a recap of TripA02",
+      "request": {
+        "tool": "summarize_trip",
+        "trip": "TripA02"
+      },
+      "answer": "TripA02 excerpt covers 1324 s and 21.34 km. Mean and peak speeds were 58.0 and 132.4 km/h. Net discharge was 2.499 kWh. Recorded events including simulations: 7.",
+      "seconds": 2.3238458179998815
+    },
+    {
+      "question": "compare TripA02 with TripA11",
+      "request": {
+        "tool": "compare_trips",
+        "trip_a": "TripA02",
+        "trip_b": "TripA11"
+      },
+      "answer": "TripA02 excerpt covered 21.34 km, 0.117 kWh/km and 24.0\u201326.0 \u00b0C. TripA11 excerpt covered 17.36 km, 0.146 kWh/km and 26.0\u201328.0 \u00b0C.",
+      "seconds": 2.2071982009997555
+    },
+    {
+      "question": "show events for TripA02",
+      "request": {
+        "tool": "find_anomalies",
+        "trip": "TripA02"
+      },
+      "answer": "TripA02 at 59 s, model alert (forest on 60 s window, unconfirmed)\nTripA02 at 179 s, model alert (forest on 60 s window, unconfirmed)\nTripA02 at 239 s, model alert (forest on 60 s window, unconfirmed)\nTripA02 at 359 s, model alert (forest on 60 s window, unconfirmed)\nTripA02 at 721 s, ADAS disengagement (Simulated example)\nTripA02 at 1199 s, model alert (forest on 60 s window, unconfirmed)\nTripA02 at 1319 s, model alert (forest on 60 s window, unconfirmed)",
+      "seconds": 1.6027134860000842
+    },
+    {
+      "question": "predict temperature for TripA02 at 120 s",
+      "request": {
+        "tool": "predict_signal",
+        "trip": "TripA02",
+        "time": 120
+      },
+      "answer": "At 150 s the forecast is 24.062 \u00b0C.",
+      "seconds": 2.697407506000218
+    },
+    {
+      "question": "why did temperature change on TripA02",
+      "request": {
+        "tool": "explain_change",
+        "trip": "TripA02",
+        "signal": "battery_temperature"
+      },
+      "answer": "Largest mean absolute model contributions on up to 32 evenly spaced samples in \u00b0C (associations only) \u2014 batt_power_kw_avg 0.033343, battery_current 0.016776, battery_temperature 0.008891",
+      "seconds": 1.9170734259996607
+    },
+    {
+      "question": "give me a recap of TripA03",
+      "request": {
+        "tool": "summarize_trip",
+        "trip": "TripA03"
+      },
+      "answer": "TripA03 excerpt covers 582 s and 12.25 km. Mean and peak speeds were 75.8 and 143.4 km/h. Net discharge was 1.803 kWh. Recorded events including simulations: 1.",
+      "seconds": 2.994297505999839
+    },
+    {
+      "question": "compare TripA03 with TripA11",
+      "request": {
+        "tool": "compare_trips",
+        "trip_a": "TripA03",
+        "trip_b": "TripA11"
+      },
+      "answer": "TripA03 excerpt covered 12.25 km, 0.147 kWh/km and 24.0\u201326.0 \u00b0C. TripA11 excerpt covered 17.36 km, 0.146 kWh/km and 26.0\u201328.0 \u00b0C.",
+      "seconds": 0.7119747249998909
+    },
+    {
+      "question": "show events for TripA03",
+      "request": {
+        "tool": "find_anomalies",
+        "trip": "TripA03"
+      },
+      "answer": "TripA03 at 350 s, ADAS disengagement (Simulated example)",
+      "seconds": 0.5047359899999719
+    },
+    {
+      "question": "predict temperature for TripA03 at 120 s",
+      "request": {
+        "tool": "predict_signal",
+        "trip": "TripA03",
+        "time": 120
+      },
+      "answer": "At 150 s the forecast is 24.009 \u00b0C.",
+      "seconds": 0.586974600999838
+    },
+    {
+      "question": "why did temperature change on TripA03",
+      "request": {
+        "tool": "explain_change",
+        "trip": "TripA03",
+        "signal": "battery_temperature"
+      },
+      "answer": "Largest mean absolute model contributions on up to 32 evenly spaced samples in \u00b0C (associations only) \u2014 batt_power_kw_avg 0.05501, battery_current 0.016401, batt_power_kw 0.013385",
+      "seconds": 0.800469540999984
+    },
+    {
+      "question": "give me a recap of TripA04",
+      "request": {
+        "tool": "summarize_trip",
+        "trip": "TripA04"
+      },
+      "answer": "TripA04 excerpt covers 324 s and 10.19 km. Mean and peak speeds were 113.3 and 136.7 km/h. Net discharge was 1.685 kWh. Recorded events including simulations: 0.",
+      "seconds": 1.4725260290001643
+    },
+    {
+      "question": "compare TripA04 with TripA11",
+      "request": {
+        "tool": "compare_trips",
+        "trip_a": "TripA04",
+        "trip_b": "TripA11"
+      },
+      "answer": "TripA04 excerpt covered 10.19 km, 0.165 kWh/km and 25.0\u201328.0 \u00b0C. TripA11 excerpt covered 17.36 km, 0.146 kWh/km and 26.0\u201328.0 \u00b0C.",
+      "seconds": 2.1389043180001863
+    },
+    {
+      "question": "show events for TripA04",
+      "request": {
+        "tool": "find_anomalies",
+        "trip": "TripA04"
+      },
+      "answer": "No stored events. Only seed 42 test trips were screened for model alerts.",
+      "seconds": 1.9697351209997578
+    },
+    {
+      "question": "predict temperature for TripA04 at 120 s",
+      "request": {
+        "tool": "predict_signal",
+        "trip": "TripA04",
+        "time": 120
+      },
+      "answer": "At 150 s the forecast is 27.090 \u00b0C.",
+      "seconds": 2.579014221000307
+    },
+    {
+      "question": "why did temperature change on TripA04",
+      "request": {
+        "tool": "explain_change",
+        "trip": "TripA04",
+        "signal": "battery_temperature"
+      },
+      "answer": "Largest mean absolute model contributions on up to 32 evenly spaced samples in \u00b0C (associations only) \u2014 batt_power_kw_avg 0.11901, battery_temperature 0.066439, battery_current 0.05343",
+      "seconds": 3.337949442000081
+    },
+    {
+      "question": "give me a recap of TripA05",
+      "request": {
+        "tool": "summarize_trip",
+        "trip": "TripA05"
+      },
+      "answer": "TripA05 excerpt covers 1278 s and 11.62 km. Mean and peak speeds were 32.7 and 80.7 km/h. Net discharge was 1.390 kWh. Recorded events including simulations: 1.",
+      "seconds": 1.7137625559998924
+    },
+    {
+      "question": "compare TripA05 with TripA11",
+      "request": {
+        "tool": "compare_trips",
+        "trip_a": "TripA05",
+        "trip_b": "TripA11"
+      },
+      "answer": "TripA05 excerpt covered 11.62 km, 0.120 kWh/km and 27.0\u201327.0 \u00b0C. TripA11 excerpt covered 17.36 km, 0.146 kWh/km and 26.0\u201328.0 \u00b0C.",
+      "seconds": 2.3987928229998943
+    },
+    {
+      "question": "show events for TripA05",
+      "request": {
+        "tool": "find_anomalies",
+        "trip": "TripA05"
+      },
+      "answer": "TripA05 at 179 s, CAN replay (Simulated voltage dropout at 0 V)",
+      "seconds": 0.966997954999897
+    },
+    {
+      "question": "predict temperature for TripA05 at 120 s",
+      "request": {
+        "tool": "predict_signal",
+        "trip": "TripA05",
+        "time": 120
+      },
+      "answer": "At 150 s the forecast is 27.003 \u00b0C.",
+      "seconds": 1.395002998000109
+    },
+    {
+      "question": "why did temperature change on TripA05",
+      "request": {
+        "tool": "explain_change",
+        "trip": "TripA05",
+        "signal": "battery_temperature"
+      },
+      "answer": "Largest mean absolute model contributions on up to 32 evenly spaced samples in \u00b0C (associations only) \u2014 batt_power_kw_avg 0.011466, battery_current 0.0083325, battery_temperature 0.0075762",
+      "seconds": 1.524037209999733
+    },
+    {
+      "question": "give me a recap of TripB34",
+      "request": {
+        "tool": "summarize_trip",
+        "trip": "TripB34"
+      },
+      "answer": "TripB34 excerpt covers 734 s and 9.15 km. Mean and peak speeds were 44.9 and 63.7 km/h. Net discharge was 1.416 kWh. Recorded events including simulations: 0.",
+      "seconds": 0.9984670610001558
+    },
+    {
+      "question": "compare TripB34 with TripA11",
+      "request": {
+        "tool": "compare_trips",
+        "trip_a": "TripB34",
+        "trip_b": "TripA11"
+      },
+      "answer": "TripB34 excerpt covered 9.15 km, 0.155 kWh/km and 11.0\u201311.0 \u00b0C. TripA11 excerpt covered 17.36 km, 0.146 kWh/km and 26.0\u201328.0 \u00b0C.",
+      "seconds": 1.8617309500000374
+    },
+    {
+      "question": "show events for TripB34",
+      "request": {
+        "tool": "find_anomalies",
+        "trip": "TripB34"
+      },
+      "answer": "No stored events. Only seed 42 test trips were screened for model alerts.",
+      "seconds": 0.8005316080002558
+    },
+    {
+      "question": "predict temperature for TripB34 at 120 s",
+      "request": {
+        "tool": "predict_signal",
+        "trip": "TripB34",
+        "time": 120
+      },
+      "answer": "At 150 s the forecast is 11.021 \u00b0C.",
+      "seconds": 0.6331990469998345
+    },
+    {
+      "question": "why did temperature change on TripB34",
+      "request": {
+        "tool": "explain_change",
+        "trip": "TripB34",
+        "signal": "battery_temperature"
+      },
+      "answer": "Largest mean absolute model contributions on up to 32 evenly spaced samples in \u00b0C (associations only) \u2014 battery_temperature 0.018576, batt_power_kw_avg 0.010633, battery_current 0.008912",
+      "seconds": 0.6873769090002497
+    },
+    {
+      "question": "give me a recap of TripB35",
+      "request": {
+        "tool": "summarize_trip",
+        "trip": "TripB35"
+      },
+      "answer": "TripB35 excerpt covers 1363 s and 15.42 km. Mean and peak speeds were 40.7 and 125.9 km/h. Net discharge was 3.206 kWh. Recorded events including simulations: 0.",
+      "seconds": 0.7095879470002728
+    },
+    {
+      "question": "compare TripB35 with TripA11",
+      "request": {
+        "tool": "compare_trips",
+        "trip_a": "TripB35",
+        "trip_b": "TripA11"
+      },
+      "answer": "TripB35 excerpt covered 15.42 km, 0.208 kWh/km and 11.0\u201313.0 \u00b0C. TripA11 excerpt covered 17.36 km, 0.146 kWh/km and 26.0\u201328.0 \u00b0C.",
+      "seconds": 0.7142301990002125
+    },
+    {
+      "question": "show events for TripB35",
+      "request": {
+        "tool": "find_anomalies",
+        "trip": "TripB35"
+      },
+      "answer": "No stored events. Only seed 42 test trips were screened for model alerts.",
+      "seconds": 1.3548805919999722
+    },
+    {
+      "question": "predict temperature for TripB35 at 120 s",
+      "request": {
+        "tool": "predict_signal",
+        "trip": "TripB35",
+        "time": 120
+      },
+      "answer": "At 150 s the forecast is 11.119 \u00b0C.",
+      "seconds": 4.165203168000062
+    },
+    {
+      "question": "why did temperature change on TripB35",
+      "request": {
+        "tool": "explain_change",
+        "trip": "TripB35",
+        "signal": "battery_temperature"
+      },
+      "answer": "Largest mean absolute model contributions on up to 32 evenly spaced samples in \u00b0C (associations only) \u2014 batt_power_kw_avg 0.027644, battery_temperature_avg 0.013544, battery_current 0.01186",
+      "seconds": 1.0855684080001993
+    },
+    {
+      "question": "give me a recap of TripB36",
+      "request": {
+        "tool": "summarize_trip",
+        "trip": "TripB36"
+      },
+      "answer": "TripB36 excerpt covers 2853 s and 38.72 km. Mean and peak speeds were 48.9 and 109.5 km/h. Net discharge was 6.175 kWh. Recorded events including simulations: 2.",
+      "seconds": 1.0827338080002846
+    },
+    {
+      "question": "compare TripB36 with TripA11",
+      "request": {
+        "tool": "compare_trips",
+        "trip_a": "TripB36",
+        "trip_b": "TripA11"
+      },
+      "answer": "TripB36 excerpt covered 38.72 km, 0.159 kWh/km and 6.0\u201310.0 \u00b0C. TripA11 excerpt covered 17.36 km, 0.146 kWh/km and 26.0\u201328.0 \u00b0C.",
+      "seconds": 0.8298652349999429
+    },
+    {
+      "question": "show events for TripB36",
+      "request": {
+        "tool": "find_anomalies",
+        "trip": "TripB36"
+      },
+      "answer": "TripB36 at 2400 s, model alert (forest on 60 s window, unconfirmed)\nTripB36 at 2520 s, model alert (error on 60 s window, unconfirmed)",
+      "seconds": 1.342649258000165
+    },
+    {
+      "question": "predict temperature for TripB36 at 120 s",
+      "request": {
+        "tool": "predict_signal",
+        "trip": "TripB36",
+        "time": 120
+      },
+      "answer": "At 150 s the forecast is 6.021 \u00b0C.",
+      "seconds": 3.8955405299998347
+    },
+    {
+      "question": "why did temperature change on TripB36",
+      "request": {
+        "tool": "explain_change",
+        "trip": "TripB36",
+        "signal": "battery_temperature"
+      },
+      "answer": "Largest mean absolute model contributions on up to 32 evenly spaced samples in \u00b0C (associations only) \u2014 battery_temperature 0.024871, batt_power_kw_avg 0.013433, velocity_avg 0.0066991",
+      "seconds": 1.7366538930000388
+    },
+    {
+      "question": "give me a recap of TripB37",
+      "request": {
+        "tool": "summarize_trip",
+        "trip": "TripB37"
+      },
+      "answer": "TripB37 excerpt covers 1418 s and 17.46 km. Mean and peak speeds were 44.3 and 106.3 km/h. Net discharge was 3.670 kWh. Recorded events including simulations: 0.",
+      "seconds": 2.8963924439999573
+    },
+    {
+      "question": "compare TripB37 with TripA11",
+      "request": {
+        "tool": "compare_trips",
+        "trip_a": "TripB37",
+        "trip_b": "TripA11"
+      },
+      "answer": "TripB37 excerpt covered 17.46 km, 0.210 kWh/km and 8.0\u201311.0 \u00b0C. TripA11 excerpt covered 17.36 km, 0.146 kWh/km and 26.0\u201328.0 \u00b0C.",
+      "seconds": 7.160422395999831
+    },
+    {
+      "question": "show events for TripB37",
+      "request": {
+        "tool": "find_anomalies",
+        "trip": "TripB37"
+      },
+      "answer": "No stored events. Only seed 42 test trips were screened for model alerts.",
+      "seconds": 1.9483433629998217
+    },
+    {
+      "question": "predict temperature for TripB37 at 120 s",
+      "request": {
+        "tool": "predict_signal",
+        "trip": "TripB37",
+        "time": 120
+      },
+      "answer": "At 150 s the forecast is 9.057 \u00b0C.",
+      "seconds": 1.9965297120002106
+    },
+    {
+      "question": "why did temperature change on TripB37",
+      "request": {
+        "tool": "explain_change",
+        "trip": "TripB37",
+        "signal": "battery_temperature"
+      },
+      "answer": "Largest mean absolute model contributions on up to 32 evenly spaced samples in \u00b0C (associations only) \u2014 batt_power_kw_avg 0.039901, battery_temperature 0.019445, battery_current 0.0090004",
+      "seconds": 0.9830900449996989
+    },
+    {
+      "question": "give me a recap of TripB38",
+      "request": {
+        "tool": "summarize_trip",
+        "trip": "TripB38"
+      },
+      "answer": "TripB38 excerpt covers 1643 s and 18.90 km. Mean and peak speeds were 41.4 and 129.5 km/h. Net discharge was 3.511 kWh. Recorded events including simulations: 4.",
+      "seconds": 1.9783723460000147
+    },
+    {
+      "question": "compare TripB38 with TripA11",
+      "request": {
+        "tool": "compare_trips",
+        "trip_a": "TripB38",
+        "trip_b": "TripA11"
+      },
+      "answer": "TripB38 excerpt covered 18.90 km, 0.186 kWh/km and -1.0\u20133.0 \u00b0C. TripA11 excerpt covered 17.36 km, 0.146 kWh/km and 26.0\u201328.0 \u00b0C.",
+      "seconds": 2.5033417380000174
+    },
+    {
+      "question": "show events for TripB38",
+      "request": {
+        "tool": "find_anomalies",
+        "trip": "TripB38"
+      },
+      "answer": "TripB38 at 60 s, model alert (forest on 60 s window, unconfirmed)\nTripB38 at 180 s, model alert (forest,autoencoder on 60 s window, unconfirmed)\nTripB38 at 240 s, model alert (forest,error on 60 s window, unconfirmed)\nTripB38 at 300 s, model alert (forest on 60 s window, unconfirmed)",
+      "seconds": 0.9219564859999991
+    },
+    {
+      "question": "predict temperature for TripB38 at 120 s",
+      "request": {
+        "tool": "predict_signal",
+        "trip": "TripB38",
+        "time": 120
+      },
+      "answer": "At 150 s the forecast is 0.531 \u00b0C.",
+      "seconds": 0.798027221999746
+    },
+    {
+      "question": "why did temperature change on TripB38",
+      "request": {
+        "tool": "explain_change",
+        "trip": "TripB38",
+        "signal": "battery_temperature"
+      },
+      "answer": "Largest mean absolute model contributions on up to 32 evenly spaced samples in \u00b0C (associations only) \u2014 battery_temperature 0.044976, batt_power_kw_avg 0.030932, battery_current 0.024491",
+      "seconds": 0.8952765610001734
+    }
+  ]
+}

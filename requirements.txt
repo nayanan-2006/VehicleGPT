@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+lightgbm
+narwhals
+scikit-learn
+torch
+tokenizers>=0.22
+safetensors>=0.5
+pyarrow
+python-can
+streamlit

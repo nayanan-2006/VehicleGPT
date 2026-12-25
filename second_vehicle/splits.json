@@ -1,0 +1,20 @@
+{
+  "0": {
+    "train": [
+      "realdriving_92"
+    ],
+    "validation": [],
+    "test": [
+      "realdriving_2"
+    ]
+  },
+  "1": {
+    "train": [
+      "realdriving_2"
+    ],
+    "validation": [],
+    "test": [
+      "realdriving_92"
+    ]
+  }
+}

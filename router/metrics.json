@@ -1,0 +1,33 @@
+{
+  "threshold": 0.4,
+  "best_epoch": 99,
+  "unique_normalized": [
+    105,
+    105,
+    105
+  ],
+  "few_shot": {
+    "n": 315,
+    "valid_rate": 1.0,
+    "exact": 0.22857142857142854,
+    "intent_accuracy": 0.16190476715564728,
+    "false_accepts": 24,
+    "unsupported": 45
+  },
+  "adapted": {
+    "n": 315,
+    "valid_rate": 1.0,
+    "exact": 0.8380952380952381,
+    "intent_accuracy": 0.7714285850524902,
+    "false_accepts": 6,
+    "unsupported": 45
+  },
+  "deployed": {
+    "n": 315,
+    "valid_rate": 1.0,
+    "exact": 0.8571428571428572,
+    "intent_accuracy": 0.7714285850524902,
+    "false_accepts": 0,
+    "unsupported": 45
+  }
+}

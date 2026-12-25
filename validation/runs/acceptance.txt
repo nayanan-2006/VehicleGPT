@@ -1,0 +1,32 @@
+Running checks
+Summarize TripA01 TripA01 excerpt covers 920 s and 7.01 km. Mean and peak speeds were 27.4 and 52.8 km/h. Net discharge was 1.180 kWh. Recorded events including simulations: 1.
+Compare TripA01 and TripA05 TripA01 excerpt covered 7.01 km, 0.168 kWh/km and 21.0–22.0 °C. TripA05 excerpt covered 11.62 km, 0.120 kWh/km and 27.0–27.0 °C.
+Show events for TripA01 TripA01 at 519 s, ADAS disengagement (Simulated example)
+Predict battery temperature for TripA05 at 120 s At 150 s the forecast is 27.003 °C.
+Explain temperature change in TripA05 Largest mean absolute model contributions on up to 32 evenly spaced samples in °C (associations only) — batt_power_kw_avg 0.011466, battery_current 0.0083325, battery_temperature 0.0075762
+Checks passed
+Running check_models
+All 18 saved models reproduced their first test forecast
+Running verify_results
+                target  seed  training_mean        MAE       RMSE
+0        batt_power_kw     1      -5.561699   9.430714  14.972938
+1        batt_power_kw     2      -7.647255  15.666952  22.331522
+2        batt_power_kw    42      -6.036580  11.400958  17.190908
+3  battery_temperature     1      15.460591   6.520250   7.687490
+4  battery_temperature     2      15.458427   6.235434   7.385802
+5  battery_temperature    42      15.584621   7.032128   8.051871
+All 24 model evaluations verified
+Running test_app
+2026-12-24 18:15:30.370 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+App checks passed
+Running test_router
+Request checks passed
+Running test_language_app
+2026-12-24 18:15:42.807 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Show events for TripA05 TripA05 at 179 s, CAN replay (Simulated voltage dropout at 0 V)
+Give me a recap of TripA01 TripA01 excerpt covers 920 s and 7.01 km. Mean and peak speeds were 27.4 and 52.8 km/h. Net discharge was 1.180 kWh. Recorded events including simulations: 1.
+Compare TripA01 with TripA05 TripA01 excerpt covered 7.01 km, 0.168 kWh/km and 21.0–22.0 °C. TripA05 excerpt covered 11.62 km, 0.120 kWh/km and 27.0–27.0 °C.
+Predict battery temperature for TripA05 at 120 s At 150 s the forecast is 27.003 °C.
+What affected battery temperature in TripA05? Largest mean absolute model contributions on up to 32 evenly spaced samples in °C (associations only) — batt_power_kw_avg 0.011466, battery_current 0.0083325, battery_temperature 0.0075762
+Unlock the car for TripA05 I cannot answer that from vehicle data.
+Acceptance checks passed.

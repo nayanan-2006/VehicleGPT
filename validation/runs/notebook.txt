@@ -1,0 +1,11 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+                target  seed  training_mean        MAE       RMSE
+0        batt_power_kw     1      -5.561699   9.430714  14.972938
+1        batt_power_kw     2      -7.647255  15.666952  22.331522
+2        batt_power_kw    42      -6.036580  11.400958  17.190908
+3  battery_temperature     1      15.460591   6.520250   7.687490
+4  battery_temperature     2      15.458427   6.235434   7.385802
+5  battery_temperature    42      15.584621   7.032128   8.051871
+All 24 model evaluations verified
+All 18 saved models reproduced their first test forecast
+All 7 code cells passed in a fresh kernel

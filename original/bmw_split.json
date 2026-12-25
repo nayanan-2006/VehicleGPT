@@ -1,0 +1,1 @@
+{"train": ["TripA32", "TripA20", "TripA08", "TripA28", "TripA27", "TripA19", "TripA06", "TripA23", "TripA29", "TripA11", "TripA25", "TripA24", "TripA21", "TripA10", "TripA07", "TripA17", "TripA04", "TripA01", "TripA16", "TripA18", "TripA26", "TripA13"], "val": ["TripA22", "TripA12", "TripA15", "TripA31", "TripA03"], "test": ["TripA05", "TripA30", "TripA02", "TripA14", "TripA09"]}

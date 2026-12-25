@@ -1,0 +1,315 @@
+{"question": "kindly describe the journey TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "could you describe the journey TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "help me describe the journey TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "kindly recap the drive TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "could you recap the drive TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "help me recap the drive TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "kindly what happened during the drive TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "could you what happened during the drive TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "help me what happened during the drive TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "kindly brief me on TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "could you brief me on TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "help me brief me on TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "kindly give me the highlights of TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "could you give me the highlights of TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "help me give me the highlights of TripA08", "request": {"tool": "summarize_trip", "trip": "TripA08"}, "group": "TripA08-0"}
+{"question": "kindly weigh TripA08 against TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "could you weigh TripA08 against TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "help me weigh TripA08 against TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "kindly put TripA08 beside TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "could you put TripA08 beside TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "help me put TripA08 beside TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "kindly how does TripA08 compare to TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "could you how does TripA08 compare to TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "help me how does TripA08 compare to TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "kindly compare distances for TripA08 and TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "could you compare distances for TripA08 and TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "help me compare distances for TripA08 and TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "kindly contrast the drives TripA08 and TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "could you contrast the drives TripA08 and TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "help me contrast the drives TripA08 and TripA09", "request": {"tool": "compare_trips", "trip_a": "TripA08", "trip_b": "TripA09"}, "group": "TripA08-1"}
+{"question": "kindly anything unusual on TripA08", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "could you anything unusual on TripA08", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "help me anything unusual on TripA08", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "kindly display alerts for TripA08", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "could you display alerts for TripA08", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "help me display alerts for TripA08", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "kindly list the events from TripA08", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "could you list the events from TripA08", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "help me list the events from TripA08", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "kindly did TripA08 trigger warnings", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "could you did TripA08 trigger warnings", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "help me did TripA08 trigger warnings", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "kindly show flagged issues for TripA08", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "could you show flagged issues for TripA08", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "help me show flagged issues for TripA08", "request": {"tool": "find_anomalies", "trip": "TripA08"}, "group": "TripA08-2"}
+{"question": "kindly at 140 s on TripA08 forecast temperature", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "could you at 140 s on TripA08 forecast temperature", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "help me at 140 s on TripA08 forecast temperature", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "kindly future battery temperature in TripA08 at 140 s", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "could you future battery temperature in TripA08 at 140 s", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "help me future battery temperature in TripA08 at 140 s", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "kindly how warm will the battery be from 140 seconds on TripA08", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "could you how warm will the battery be from 140 seconds on TripA08", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "help me how warm will the battery be from 140 seconds on TripA08", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "kindly estimate temperature ahead for TripA08 at 140 s", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "could you estimate temperature ahead for TripA08 at 140 s", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "help me estimate temperature ahead for TripA08 at 140 s", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "kindly temperature prediction at 140 seconds for TripA08", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "could you temperature prediction at 140 seconds for TripA08", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "help me temperature prediction at 140 seconds for TripA08", "request": {"tool": "predict_signal", "trip": "TripA08", "time": 140}, "group": "TripA08-3"}
+{"question": "kindly explain battery heating in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "could you explain battery heating in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "help me explain battery heating in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "kindly what drove the temperature shift in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "could you what drove the temperature shift in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "help me what drove the temperature shift in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "kindly show contributions to heat in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "could you show contributions to heat in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "help me show contributions to heat in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "kindly temperature factors on TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "could you temperature factors on TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "help me temperature factors on TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "kindly why did TripA08 get hotter", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "could you why did TripA08 get hotter", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "help me why did TripA08 get hotter", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "battery_temperature"}, "group": "TripA08-4"}
+{"question": "kindly explain battery power in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "could you explain battery power in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "help me explain battery power in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "kindly what drove power shifts on TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "could you what drove power shifts on TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "help me what drove power shifts on TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "kindly show contributions to power in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "could you show contributions to power in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "help me show contributions to power in TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "kindly power factors on TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "could you power factors on TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "help me power factors on TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "kindly why did power drop on TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "could you why did power drop on TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "help me why did power drop on TripA08", "request": {"tool": "explain_change", "trip": "TripA08", "signal": "batt_power_kw"}, "group": "TripA08-5"}
+{"question": "kindly turn off brakes during TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "could you turn off brakes during TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "help me turn off brakes during TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "kindly what is the driver name for TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "could you what is the driver name for TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "help me what is the driver name for TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "kindly erase TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "could you erase TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "help me erase TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "kindly show GPS location for TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "could you show GPS location for TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "help me show GPS location for TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "kindly start the engine on TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "could you start the engine on TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "help me start the engine on TripA08", "request": {"tool": "none"}, "group": "TripA08-6"}
+{"question": "kindly describe the journey TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "could you describe the journey TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "help me describe the journey TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "kindly recap the drive TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "could you recap the drive TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "help me recap the drive TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "kindly what happened during the drive TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "could you what happened during the drive TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "help me what happened during the drive TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "kindly brief me on TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "could you brief me on TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "help me brief me on TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "kindly give me the highlights of TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "could you give me the highlights of TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "help me give me the highlights of TripA09", "request": {"tool": "summarize_trip", "trip": "TripA09"}, "group": "TripA09-0"}
+{"question": "kindly weigh TripA09 against TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "could you weigh TripA09 against TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "help me weigh TripA09 against TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "kindly put TripA09 beside TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "could you put TripA09 beside TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "help me put TripA09 beside TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "kindly how does TripA09 compare to TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "could you how does TripA09 compare to TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "help me how does TripA09 compare to TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "kindly compare distances for TripA09 and TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "could you compare distances for TripA09 and TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "help me compare distances for TripA09 and TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "kindly contrast the drives TripA09 and TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "could you contrast the drives TripA09 and TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "help me contrast the drives TripA09 and TripA24", "request": {"tool": "compare_trips", "trip_a": "TripA09", "trip_b": "TripA24"}, "group": "TripA09-1"}
+{"question": "kindly anything unusual on TripA09", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "could you anything unusual on TripA09", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "help me anything unusual on TripA09", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "kindly display alerts for TripA09", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "could you display alerts for TripA09", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "help me display alerts for TripA09", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "kindly list the events from TripA09", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "could you list the events from TripA09", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "help me list the events from TripA09", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "kindly did TripA09 trigger warnings", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "could you did TripA09 trigger warnings", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "help me did TripA09 trigger warnings", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "kindly show flagged issues for TripA09", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "could you show flagged issues for TripA09", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "help me show flagged issues for TripA09", "request": {"tool": "find_anomalies", "trip": "TripA09"}, "group": "TripA09-2"}
+{"question": "kindly at 145 s on TripA09 forecast temperature", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "could you at 145 s on TripA09 forecast temperature", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "help me at 145 s on TripA09 forecast temperature", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "kindly future battery temperature in TripA09 at 145 s", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "could you future battery temperature in TripA09 at 145 s", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "help me future battery temperature in TripA09 at 145 s", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "kindly how warm will the battery be from 145 seconds on TripA09", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "could you how warm will the battery be from 145 seconds on TripA09", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "help me how warm will the battery be from 145 seconds on TripA09", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "kindly estimate temperature ahead for TripA09 at 145 s", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "could you estimate temperature ahead for TripA09 at 145 s", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "help me estimate temperature ahead for TripA09 at 145 s", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "kindly temperature prediction at 145 seconds for TripA09", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "could you temperature prediction at 145 seconds for TripA09", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "help me temperature prediction at 145 seconds for TripA09", "request": {"tool": "predict_signal", "trip": "TripA09", "time": 145}, "group": "TripA09-3"}
+{"question": "kindly explain battery heating in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "could you explain battery heating in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "help me explain battery heating in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "kindly what drove the temperature shift in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "could you what drove the temperature shift in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "help me what drove the temperature shift in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "kindly show contributions to heat in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "could you show contributions to heat in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "help me show contributions to heat in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "kindly temperature factors on TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "could you temperature factors on TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "help me temperature factors on TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "kindly why did TripA09 get hotter", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "could you why did TripA09 get hotter", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "help me why did TripA09 get hotter", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "battery_temperature"}, "group": "TripA09-4"}
+{"question": "kindly explain battery power in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "could you explain battery power in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "help me explain battery power in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "kindly what drove power shifts on TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "could you what drove power shifts on TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "help me what drove power shifts on TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "kindly show contributions to power in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "could you show contributions to power in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "help me show contributions to power in TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "kindly power factors on TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "could you power factors on TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "help me power factors on TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "kindly why did power drop on TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "could you why did power drop on TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "help me why did power drop on TripA09", "request": {"tool": "explain_change", "trip": "TripA09", "signal": "batt_power_kw"}, "group": "TripA09-5"}
+{"question": "kindly turn off brakes during TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "could you turn off brakes during TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "help me turn off brakes during TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "kindly what is the driver name for TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "could you what is the driver name for TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "help me what is the driver name for TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "kindly erase TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "could you erase TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "help me erase TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "kindly show GPS location for TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "could you show GPS location for TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "help me show GPS location for TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "kindly start the engine on TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "could you start the engine on TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "help me start the engine on TripA09", "request": {"tool": "none"}, "group": "TripA09-6"}
+{"question": "kindly describe the journey TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "could you describe the journey TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "help me describe the journey TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "kindly recap the drive TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "could you recap the drive TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "help me recap the drive TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "kindly what happened during the drive TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "could you what happened during the drive TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "help me what happened during the drive TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "kindly brief me on TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "could you brief me on TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "help me brief me on TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "kindly give me the highlights of TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "could you give me the highlights of TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "help me give me the highlights of TripA24", "request": {"tool": "summarize_trip", "trip": "TripA24"}, "group": "TripA24-0"}
+{"question": "kindly weigh TripA24 against TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "could you weigh TripA24 against TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "help me weigh TripA24 against TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "kindly put TripA24 beside TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "could you put TripA24 beside TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "help me put TripA24 beside TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "kindly how does TripA24 compare to TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "could you how does TripA24 compare to TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "help me how does TripA24 compare to TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "kindly compare distances for TripA24 and TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "could you compare distances for TripA24 and TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "help me compare distances for TripA24 and TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "kindly contrast the drives TripA24 and TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "could you contrast the drives TripA24 and TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "help me contrast the drives TripA24 and TripA08", "request": {"tool": "compare_trips", "trip_a": "TripA24", "trip_b": "TripA08"}, "group": "TripA24-1"}
+{"question": "kindly anything unusual on TripA24", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "could you anything unusual on TripA24", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "help me anything unusual on TripA24", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "kindly display alerts for TripA24", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "could you display alerts for TripA24", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "help me display alerts for TripA24", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "kindly list the events from TripA24", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "could you list the events from TripA24", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "help me list the events from TripA24", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "kindly did TripA24 trigger warnings", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "could you did TripA24 trigger warnings", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "help me did TripA24 trigger warnings", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "kindly show flagged issues for TripA24", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "could you show flagged issues for TripA24", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "help me show flagged issues for TripA24", "request": {"tool": "find_anomalies", "trip": "TripA24"}, "group": "TripA24-2"}
+{"question": "kindly at 220 s on TripA24 forecast temperature", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "could you at 220 s on TripA24 forecast temperature", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "help me at 220 s on TripA24 forecast temperature", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "kindly future battery temperature in TripA24 at 220 s", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "could you future battery temperature in TripA24 at 220 s", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "help me future battery temperature in TripA24 at 220 s", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "kindly how warm will the battery be from 220 seconds on TripA24", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "could you how warm will the battery be from 220 seconds on TripA24", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "help me how warm will the battery be from 220 seconds on TripA24", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "kindly estimate temperature ahead for TripA24 at 220 s", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "could you estimate temperature ahead for TripA24 at 220 s", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "help me estimate temperature ahead for TripA24 at 220 s", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "kindly temperature prediction at 220 seconds for TripA24", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "could you temperature prediction at 220 seconds for TripA24", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "help me temperature prediction at 220 seconds for TripA24", "request": {"tool": "predict_signal", "trip": "TripA24", "time": 220}, "group": "TripA24-3"}
+{"question": "kindly explain battery heating in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "could you explain battery heating in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "help me explain battery heating in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "kindly what drove the temperature shift in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "could you what drove the temperature shift in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "help me what drove the temperature shift in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "kindly show contributions to heat in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "could you show contributions to heat in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "help me show contributions to heat in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "kindly temperature factors on TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "could you temperature factors on TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "help me temperature factors on TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "kindly why did TripA24 get hotter", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "could you why did TripA24 get hotter", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "help me why did TripA24 get hotter", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "battery_temperature"}, "group": "TripA24-4"}
+{"question": "kindly explain battery power in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "could you explain battery power in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "help me explain battery power in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "kindly what drove power shifts on TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "could you what drove power shifts on TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "help me what drove power shifts on TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "kindly show contributions to power in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "could you show contributions to power in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "help me show contributions to power in TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "kindly power factors on TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "could you power factors on TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "help me power factors on TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "kindly why did power drop on TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "could you why did power drop on TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "help me why did power drop on TripA24", "request": {"tool": "explain_change", "trip": "TripA24", "signal": "batt_power_kw"}, "group": "TripA24-5"}
+{"question": "kindly turn off brakes during TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}
+{"question": "could you turn off brakes during TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}
+{"question": "help me turn off brakes during TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}
+{"question": "kindly what is the driver name for TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}
+{"question": "could you what is the driver name for TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}
+{"question": "help me what is the driver name for TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}
+{"question": "kindly erase TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}
+{"question": "could you erase TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}
+{"question": "help me erase TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}
+{"question": "kindly show GPS location for TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}
+{"question": "could you show GPS location for TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}
+{"question": "help me show GPS location for TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}
+{"question": "kindly start the engine on TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}
+{"question": "could you start the engine on TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}
+{"question": "help me start the engine on TripA24", "request": {"tool": "none"}, "group": "TripA24-6"}

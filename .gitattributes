@@ -1,0 +1,2 @@
+edge_model/*.safetensors filter=lfs diff=lfs merge=lfs -text
+edge_model/*.bf16 filter=lfs diff=lfs merge=lfs -text

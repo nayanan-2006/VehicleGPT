@@ -1,0 +1,382 @@
+[
+  {
+    "question": "Trip A31 in a nutshell?",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA31"
+    },
+    "predicted": {
+      "tool": "summarize_trip",
+      "trip": "TripA31"
+    },
+    "match": true
+  },
+  {
+    "question": "Could I get a short description of TripA32?",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA32"
+    },
+    "predicted": {
+      "tool": "summarize_trip",
+      "trip": "TripA32"
+    },
+    "match": true
+  },
+  {
+    "question": "What can you tell me about TripA12?",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA12"
+    },
+    "predicted": {
+      "tool": "summarize_trip",
+      "trip": "TripA12"
+    },
+    "match": true
+  },
+  {
+    "question": "Sum up TripA10 for me.",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA10"
+    },
+    "predicted": {
+      "tool": "summarize_trip",
+      "trip": "TripA10"
+    },
+    "match": true
+  },
+  {
+    "question": "TripA31 vs TripA32",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA31",
+      "trip_b": "TripA32"
+    },
+    "predicted": {
+      "tool": "compare_trips",
+      "trip_a": "TripA31",
+      "trip_b": "TripA32"
+    },
+    "match": true
+  },
+  {
+    "question": "Was TripA09 longer than TripA06?",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA09",
+      "trip_b": "TripA06"
+    },
+    "predicted": {
+      "tool": "compare_trips",
+      "trip_a": "TripA09",
+      "trip_b": "TripA06"
+    },
+    "match": true
+  },
+  {
+    "question": "Compare the distances covered by TripA18 and TripA02.",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA18",
+      "trip_b": "TripA02"
+    },
+    "predicted": {
+      "tool": "compare_trips",
+      "trip_a": "TripA18",
+      "trip_b": "TripA02"
+    },
+    "match": true
+  },
+  {
+    "question": "How different were TripA02 and TripA03?",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA02",
+      "trip_b": "TripA03"
+    },
+    "predicted": {
+      "tool": "compare_trips",
+      "trip_a": "TripA02",
+      "trip_b": "TripA03"
+    },
+    "match": true
+  },
+  {
+    "question": "Any red flags on TripA05?",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA05"
+    },
+    "predicted": {
+      "tool": "find_anomalies",
+      "trip": "TripA05"
+    },
+    "match": true
+  },
+  {
+    "question": "Did you spot anything odd in TripA31?",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA31"
+    },
+    "predicted": {
+      "tool": "find_anomalies",
+      "trip": "TripA31"
+    },
+    "match": true
+  },
+  {
+    "question": "Show me alerts from Trip A01.",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "match": true
+  },
+  {
+    "question": "Were there faults during TripA07?",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA07"
+    },
+    "predicted": {
+      "tool": "find_anomalies",
+      "trip": "TripA07"
+    },
+    "match": true
+  },
+  {
+    "question": "Predict cell temperature from 98 seconds into TripA18.",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA18",
+      "time": 98
+    },
+    "predicted": {
+      "tool": "predict_signal",
+      "trip": "TripA18",
+      "time": 98
+    },
+    "match": true
+  },
+  {
+    "question": "At 160s in TripA12 what is the temperature forecast?",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA12",
+      "time": 160
+    },
+    "predicted": {
+      "tool": "predict_signal",
+      "trip": "TripA12",
+      "time": 160
+    },
+    "match": true
+  },
+  {
+    "question": "TripA05 at 120 s, where is battery temperature headed?",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA05",
+      "time": 120
+    },
+    "predicted": {
+      "tool": "predict_signal",
+      "trip": "TripA05",
+      "time": 120
+    },
+    "match": true
+  },
+  {
+    "question": "Predict battery temperature at 190 seconds on TripA31.",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA31",
+      "time": 190
+    },
+    "predicted": {
+      "tool": "predict_signal",
+      "trip": "TripA31",
+      "time": 190
+    },
+    "match": true
+  },
+  {
+    "question": "Why was the battery getting hotter on TripA32?",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA32",
+      "signal": "battery_temperature"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA32",
+      "signal": "battery_temperature"
+    },
+    "match": true
+  },
+  {
+    "question": "What features explain the temperature change on TripA22?",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA22",
+      "signal": "battery_temperature"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA22",
+      "signal": "battery_temperature"
+    },
+    "match": true
+  },
+  {
+    "question": "TripA03 battery warming, any explanation?",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA03",
+      "signal": "battery_temperature"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA03",
+      "signal": "batt_power_kw"
+    },
+    "match": false
+  },
+  {
+    "question": "Why did the pack cool down on TripA14?",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA14",
+      "signal": "battery_temperature"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA14",
+      "signal": "battery_temperature"
+    },
+    "match": true
+  },
+  {
+    "question": "What caused the power draw to rise during TripA05?",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA05",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA05",
+      "signal": "batt_power_kw"
+    },
+    "match": true
+  },
+  {
+    "question": "Why did the power fall on TripA12?",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA12",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA12",
+      "signal": "batt_power_kw"
+    },
+    "match": true
+  },
+  {
+    "question": "Explain the variation in kilowatts for TripA32.",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA32",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA32",
+      "signal": "battery_temperature"
+    },
+    "match": false
+  },
+  {
+    "question": "TripA04 power demand changed. Why?",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "match": true
+  },
+  {
+    "question": "Can you tell me the outside temperature on TripA05?",
+    "expected": {
+      "tool": "none"
+    },
+    "predicted": {
+      "tool": "none"
+    },
+    "match": true
+  },
+  {
+    "question": "Where was TripA31 recorded?",
+    "expected": {
+      "tool": "none"
+    },
+    "predicted": {
+      "tool": "none"
+    },
+    "match": true
+  },
+  {
+    "question": "Show tire pressure on TripA11.",
+    "expected": {
+      "tool": "none"
+    },
+    "predicted": {
+      "tool": "none"
+    },
+    "match": true
+  },
+  {
+    "question": "Delete all alerts for TripA05.",
+    "expected": {
+      "tool": "none"
+    },
+    "predicted": {
+      "tool": "none"
+    },
+    "match": true
+  },
+  {
+    "question": "How much did TripA07 cost?",
+    "expected": {
+      "tool": "none"
+    },
+    "predicted": {
+      "tool": "none"
+    },
+    "match": true
+  },
+  {
+    "question": "Who was driving TripA31?",
+    "expected": {
+      "tool": "none"
+    },
+    "predicted": {
+      "tool": "none"
+    },
+    "match": true
+  }
+]

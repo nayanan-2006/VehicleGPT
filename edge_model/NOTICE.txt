@@ -1,0 +1,6 @@
+Derived from Qwen/Qwen2.5-0.5B-Instruct by the Qwen team, Apache License 2.0.
+Revision 7ae557604adf67be50417f59c2c2f167def9a775.
+VehicleGPT changes include a merged final-layer rank-16 LoRA adapter,
+8-bit per-output-channel linear weights, a BF16 embedding table, and
+a seven-label output head. The runtime is intended only for question routing.
+Rebuild with quantize.py and the original model.

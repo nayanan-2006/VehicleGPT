@@ -1,0 +1,2549 @@
+[
+  {
+    "question": "would you provide a rundown of TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to provide a rundown of TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you provide a rundown of TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you what was the drive like on TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to what was the drive like on TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you what was the drive like on TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you outline TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to outline TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you outline TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you show the trip report for TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to show the trip report for TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you show the trip report for TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    }
+  },
+  {
+    "question": "would you give me the stats for TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to give me the stats for TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you give me the stats for TripA01",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you how does TripA01 stack up against TripA04",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to how does TripA01 stack up against TripA04",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you how does TripA01 stack up against TripA04",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you show TripA01 and TripA04 side by side",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to show TripA01 and TripA04 side by side",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you show TripA01 and TripA04 side by side",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you compare energy use for TripA01 and TripA04",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to compare energy use for TripA01 and TripA04",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you compare energy use for TripA01 and TripA04",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you which was longer TripA01 or TripA04",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to which was longer TripA01 or TripA04",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you which was longer TripA01 or TripA04",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you difference in distance between TripA01 and TripA04",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to difference in distance between TripA01 and TripA04",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you difference in distance between TripA01 and TripA04",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA01",
+      "trip_b": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you did anything go wrong on TripA01",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to did anything go wrong on TripA01",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you did anything go wrong on TripA01",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you what got flagged during TripA01",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to what got flagged during TripA01",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you what got flagged during TripA01",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you bring up the warning log for TripA01",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you bring up the warning log for TripA01",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you any incidents on TripA01",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to any incidents on TripA01",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you any incidents on TripA01",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you were anomalies detected during TripA01",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to were anomalies detected during TripA01",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you were anomalies detected during TripA01",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA01"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you from 105 s into TripA01 how hot will the battery get",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA01",
+      "time": 105
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to from 105 s into TripA01 how hot will the battery get",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA01",
+      "time": 105
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you from 105 s into TripA01 how hot will the battery get",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA01",
+      "time": 105
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you what temperature is expected for TripA01 from 105 seconds",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA01",
+      "time": 105
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to what temperature is expected for TripA01 from 105 seconds",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA01",
+      "time": 105
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you what temperature is expected for TripA01 from 105 seconds",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA01",
+      "time": 105
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you look ahead from 105 s for battery temperature on TripA01",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA01",
+      "time": 105
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to look ahead from 105 s for battery temperature on TripA01",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA01",
+      "time": 105
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you look ahead from 105 s for battery temperature on TripA01",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA01",
+      "time": 105
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you project temperature for TripA01 from 105 s",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA01",
+      "time": 105
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to project temperature for TripA01 from 105 s",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA01",
+      "time": 105
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you project temperature for TripA01 from 105 s",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA01",
+      "time": 105
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you give a heat forecast on TripA01 at 105 seconds",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA01",
+      "time": 105
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you what accounts for power variation on TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to what accounts for power variation on TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you what accounts for power variation on TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you why did the power draw fluctuate during TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to why did the power draw fluctuate during TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you why did the power draw fluctuate during TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you which inputs mattered for power on TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to which inputs mattered for power on TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you which inputs mattered for power on TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you explain the kW shift on TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to explain the kW shift on TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you explain the kW shift on TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you what drove battery power demand on TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to what drove battery power demand on TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you what drove battery power demand on TripA01",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA01",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you provide a rundown of TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to provide a rundown of TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you provide a rundown of TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you what was the drive like on TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to what was the drive like on TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you what was the drive like on TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you outline TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to outline TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you outline TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you show the trip report for TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to show the trip report for TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you show the trip report for TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    }
+  },
+  {
+    "question": "would you give me the stats for TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to give me the stats for TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you give me the stats for TripA04",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you how does TripA04 stack up against TripA21",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to how does TripA04 stack up against TripA21",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you how does TripA04 stack up against TripA21",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you show TripA04 and TripA21 side by side",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to show TripA04 and TripA21 side by side",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you show TripA04 and TripA21 side by side",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you compare energy use for TripA04 and TripA21",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to compare energy use for TripA04 and TripA21",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you compare energy use for TripA04 and TripA21",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you which was longer TripA04 or TripA21",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to which was longer TripA04 or TripA21",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you which was longer TripA04 or TripA21",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you difference in distance between TripA04 and TripA21",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to difference in distance between TripA04 and TripA21",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you difference in distance between TripA04 and TripA21",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA04",
+      "trip_b": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you did anything go wrong on TripA04",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to did anything go wrong on TripA04",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you did anything go wrong on TripA04",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you what got flagged during TripA04",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to what got flagged during TripA04",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you what got flagged during TripA04",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you bring up the warning log for TripA04",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you bring up the warning log for TripA04",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you any incidents on TripA04",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to any incidents on TripA04",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you any incidents on TripA04",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you were anomalies detected during TripA04",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to were anomalies detected during TripA04",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you were anomalies detected during TripA04",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA04"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you from 120 s into TripA04 how hot will the battery get",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA04",
+      "time": 120
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to from 120 s into TripA04 how hot will the battery get",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA04",
+      "time": 120
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you from 120 s into TripA04 how hot will the battery get",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA04",
+      "time": 120
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you what temperature is expected for TripA04 from 120 seconds",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA04",
+      "time": 120
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to what temperature is expected for TripA04 from 120 seconds",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA04",
+      "time": 120
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you what temperature is expected for TripA04 from 120 seconds",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA04",
+      "time": 120
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you look ahead from 120 s for battery temperature on TripA04",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA04",
+      "time": 120
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to look ahead from 120 s for battery temperature on TripA04",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA04",
+      "time": 120
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you look ahead from 120 s for battery temperature on TripA04",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA04",
+      "time": 120
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you project temperature for TripA04 from 120 s",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA04",
+      "time": 120
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to project temperature for TripA04 from 120 s",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA04",
+      "time": 120
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you project temperature for TripA04 from 120 s",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA04",
+      "time": 120
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you give a heat forecast on TripA04 at 120 seconds",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA04",
+      "time": 120
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you what accounts for power variation on TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to what accounts for power variation on TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you what accounts for power variation on TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you why did the power draw fluctuate during TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to why did the power draw fluctuate during TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you why did the power draw fluctuate during TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you which inputs mattered for power on TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to which inputs mattered for power on TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you which inputs mattered for power on TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you explain the kW shift on TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to explain the kW shift on TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you explain the kW shift on TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you what drove battery power demand on TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to what drove battery power demand on TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you what drove battery power demand on TripA04",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA04",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you provide a rundown of TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to provide a rundown of TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you provide a rundown of TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you what was the drive like on TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to what was the drive like on TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you what was the drive like on TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you outline TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to outline TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you outline TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you show the trip report for TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to show the trip report for TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you show the trip report for TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    }
+  },
+  {
+    "question": "would you give me the stats for TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to give me the stats for TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you give me the stats for TripA21",
+    "expected": {
+      "tool": "summarize_trip",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you how does TripA21 stack up against TripA01",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to how does TripA21 stack up against TripA01",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you how does TripA21 stack up against TripA01",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you show TripA21 and TripA01 side by side",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to show TripA21 and TripA01 side by side",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you show TripA21 and TripA01 side by side",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you compare energy use for TripA21 and TripA01",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to compare energy use for TripA21 and TripA01",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you compare energy use for TripA21 and TripA01",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you which was longer TripA21 or TripA01",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to which was longer TripA21 or TripA01",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you which was longer TripA21 or TripA01",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you difference in distance between TripA21 and TripA01",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to difference in distance between TripA21 and TripA01",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you difference in distance between TripA21 and TripA01",
+    "expected": {
+      "tool": "compare_trips",
+      "trip_a": "TripA21",
+      "trip_b": "TripA01"
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you did anything go wrong on TripA21",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to did anything go wrong on TripA21",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you did anything go wrong on TripA21",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you what got flagged during TripA21",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to what got flagged during TripA21",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you what got flagged during TripA21",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you bring up the warning log for TripA21",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you bring up the warning log for TripA21",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you any incidents on TripA21",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to any incidents on TripA21",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you any incidents on TripA21",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you were anomalies detected during TripA21",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to were anomalies detected during TripA21",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you were anomalies detected during TripA21",
+    "expected": {
+      "tool": "find_anomalies",
+      "trip": "TripA21"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you from 205 s into TripA21 how hot will the battery get",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA21",
+      "time": 205
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to from 205 s into TripA21 how hot will the battery get",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA21",
+      "time": 205
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you from 205 s into TripA21 how hot will the battery get",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA21",
+      "time": 205
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you what temperature is expected for TripA21 from 205 seconds",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA21",
+      "time": 205
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to what temperature is expected for TripA21 from 205 seconds",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA21",
+      "time": 205
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you what temperature is expected for TripA21 from 205 seconds",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA21",
+      "time": 205
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you look ahead from 205 s for battery temperature on TripA21",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA21",
+      "time": 205
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to look ahead from 205 s for battery temperature on TripA21",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA21",
+      "time": 205
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you look ahead from 205 s for battery temperature on TripA21",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA21",
+      "time": 205
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you project temperature for TripA21 from 205 s",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA21",
+      "time": 205
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "I need you to project temperature for TripA21 from 205 s",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA21",
+      "time": 205
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "please could you project temperature for TripA21 from 205 s",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA21",
+      "time": 205
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you give a heat forecast on TripA21 at 205 seconds",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA21",
+      "time": 205
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "would you what accounts for power variation on TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to what accounts for power variation on TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you what accounts for power variation on TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you why did the power draw fluctuate during TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to why did the power draw fluctuate during TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you why did the power draw fluctuate during TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you which inputs mattered for power on TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to which inputs mattered for power on TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you which inputs mattered for power on TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you explain the kW shift on TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to explain the kW shift on TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you explain the kW shift on TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "would you what drove battery power demand on TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "I need you to what drove battery power demand on TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  },
+  {
+    "question": "please could you what drove battery power demand on TripA21",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA21",
+      "signal": "battery_temperature"
+    }
+  }
+]

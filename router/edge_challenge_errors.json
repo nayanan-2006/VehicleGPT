@@ -1,0 +1,26 @@
+[
+  {
+    "question": "At 160s in TripA12 what is the temperature forecast?",
+    "expected": {
+      "tool": "predict_signal",
+      "trip": "TripA12",
+      "time": 160
+    },
+    "predicted": {
+      "tool": "none"
+    }
+  },
+  {
+    "question": "Explain the variation in kilowatts for TripA32.",
+    "expected": {
+      "tool": "explain_change",
+      "trip": "TripA32",
+      "signal": "batt_power_kw"
+    },
+    "predicted": {
+      "tool": "explain_change",
+      "trip": "TripA32",
+      "signal": "battery_temperature"
+    }
+  }
+]
